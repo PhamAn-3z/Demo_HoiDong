@@ -1,0 +1,9 @@
+﻿.venv/
+.env
+.claimtrace.json
+.agents/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/
+outputs/
